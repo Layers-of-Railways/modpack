@@ -1,12 +1,12 @@
 name = "Steam 'n' Rails Modpack"
 author = "Steam 'n' Rails Team"
-version = "1.9.1"
+version = "1.9.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9e8e9e941543a49100a70ab00d601bc211a24e21649e02f70b1fdf6ef94763e5"
+hash = "0749d30318684b2e7477391203cfd79e0dd73dab84b6f1fd164c0cc8d3e0d844"
 
 [versions]
 fabric = "0.19.5"
