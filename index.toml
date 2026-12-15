@@ -1825,7 +1825,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight-refabricated.pw.toml"
-hash = "e09385ac1a1c0900b8fa619290eb0f0539949ebbc59f7604a7699485784ccc85"
+hash = "17bd69adb3f550e1b52dd2424dc41b5ea4658771ee209be2af9d0b5f0a0d6781"
 metafile = true
 
 [[files]]
@@ -2030,7 +2030,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "2915c859d1aad814946a4a7342314f53b02bf1581aa786fdc20cc7c37e6fcc9e"
+hash = "f3e6f5c24caaac9bdadc34429c62711a86a25a6531598c77f44c52454b57218d"
 metafile = true
 
 [[files]]

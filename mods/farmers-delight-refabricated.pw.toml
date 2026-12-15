@@ -1,6 +1,7 @@
 name = "Farmer's Delight Refabricated"
 filename = "FarmersDelight-1.20.1-2.4.1+refabricated.jar"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/7vxePowz/versions/Z8UNayLO/FarmersDelight-1.20.1-2.4.1%2Brefabricated.jar"
